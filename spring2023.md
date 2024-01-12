@@ -1,0 +1,13 @@
+# Questions to explore NPac data set 
+
+## Q1: Which type of transporter proteins are the most abundant?
+
+### Possible Approach/s: 
+- Once data is loaded into python, parse the file into the fields. Then parse target name by “.” Which would allow us to get V, w, x, y, & z alone. To get the transporter class abundance we can set 9 int counter (1 for each transpoerter class) and then iterate through the array of the V values (would have to convert from string to int) and append the corresponding int counter. From here we can make the int counters into an array and plot them. We can also parse on W and do the same int array and iteration process and plot to see the subclasses absence we have and then do the same process again for X but not sure it’s worth graphing X.
+
+### Expected Results:
+
+[[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/Picture1.png]]
+
+### Expected Problems:
+This part I feel like the problems will just be figuring out python packages and learning to graph bar graphs in python
