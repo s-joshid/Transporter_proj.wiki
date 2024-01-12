@@ -11,3 +11,5 @@
 
 ### Expected Problems:
 This part I feel like the problems will just be figuring out python packages and learning to graph bar graphs in python
+
+The script I used to do this week's work is [here](https://github.com/s-joshid/Transporter_proj/blob/main/scripts/best_annotation.py). 
