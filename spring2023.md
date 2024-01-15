@@ -19,5 +19,7 @@ Parse the Target name on “.” And then make an int array and iterate through 
 
 ### Expected Results: 
 
+[[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/Picture2.png]]
+
 ### Expected Problems:
 Not enough research on transporters, so many will have uncategorized/unknown results. Distinction of substrate group vs substrate might have to be made. Also, different proteins might have different confidence levels for substrate specificity (eg some are experimentally verified while others are speculates) 
