@@ -1,10 +1,10 @@
-#Notes on additional HMM models 
+# Notes on additional HMM models 
 
-##InterPro HMMS
+## InterPro HMMS
 * Currently could not find a way to get profile HMMs for a specific InterPro entry 
 * I could find 55 HMMS by searching transporter HMMS -> good place to start 
 
-###To expand further 
+### To expand further 
 * Instead of doing HMMscan, we can instead use InterPro scan  unfortunately this would be all proteins not just transporters; could do post filtering with the downloaded list of proteins from interpro
       * https://www.biostars.org/p/308228/  they say you can access all the HMMS when downloaded but again, unless they’re named perfectly, I doubt I can pull out transporter HMMS 
       *  Another option is to do directly to member databases and download the ones we want from there
@@ -32,7 +32,7 @@
 4. TcDoms -> Unipro 
      might be best option as it’s a one-to-one match and Interpro also maps to unipro
 
-##Possible approaches 
+## Possible approaches 
 
  * 1st part would be to use uniport to ensure that we have a references database that has no repeats 
 
@@ -45,10 +45,10 @@
     * * GO subsets go exist
     * * Could also load in the unipro IDs and then use GO subsets to filter the proteins if that's easier 
 
-#Additional Notes on Interpro
-##Interpro: big database that combine member databases into one
+# Additional Notes on Interpro
+## Interpro: big database that combine member databases into one
 
-###Member DB sources (https://www.ebi.ac.uk/interpro/) :\
+### Member DB sources (https://www.ebi.ac.uk/interpro/) :\
 * CATH-Gene3D :  protein fams + domain architectures in complete genomes; based at University College, London, UK
 * CDD: collection of multiple annotated sequence alignment models for ancient domains and full-length proteins; includes NCBI mod4els, and domain models from several external source databases
 * HAMAP: profiles manually created by expert curators; based at Swiss institute of bioinformatics (SIB)
@@ -61,4 +61,8 @@
 * SFLD: hierarchical classification of enzymes that relates specific sequence-structure features to specific chemical capabilities 
 * SMART: allows identification & annotation of genetically mobile domains and analysis of domain architecture; at EMBL Germany 
 * SUPERFAMILY: library of profile hidem HMMS representing proteins of known structure, library based on SCOP classification; based on university of Bristol 
+
+### Possible Issues:
+* Each db seems to have a diff protein classification nomenclature 
+* Tcdoms standard not applicable here
 
