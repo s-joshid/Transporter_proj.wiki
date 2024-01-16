@@ -16,18 +16,18 @@
 ## Matching to TcDoms in some way
 
 1. Go Terms 
-     *a. Possible bc TSV file includes all go terms of all the TcDoms protein 
-     *b. Not unique so not sure if this is something we want to use to connect tcdoms and 
+     * a. Possible bc TSV file includes all go terms of all the TcDoms protein 
+     * b. Not unique so not sure if this is something we want to use to connect tcdoms and 
       interpro
 
 2. PBD
-     *a. Not plausible to use for a unique DB of references, if going off TSV downloaded 
+     * a. Not plausible to use for a unique DB of references, if going off TSV downloaded 
       file from InterPro, same as GO, it’s not unique 
-     *b. Used for visualizing structure, but we want to focus on function
+     * b. Used for visualizing structure, but we want to focus on function
 
 3. PFAM 
-     *a. Would not include interPro proteins from other sources
-     *b. Possible bc TSV file included PFAM ID if any 
+     * a. Would not include interPro proteins from other sources
+     * b. Possible bc TSV file included PFAM ID if any 
 
 4. TcDoms -> Unipro 
      might be best option as it’s a one-to-one match and Interpro also maps to unipro
