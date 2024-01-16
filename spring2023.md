@@ -64,11 +64,11 @@ might not be able to partition data on time of day if collection dataset does no
  - Dombtblout: each line is a domain  NOT A PROTEIN... rather a functional/structural unit within a protein; can be proteins but usually are not  does this mean we have domain sequences that correspond to a certain protein but not necessarily proteins? Feel like that would affect abundance… 
  - Target name is in TC format 
      *  As per tcDoms site TC# is normally in V.W.X.Y.Z. format
-	** V: # corresponding to transporter class (eg channel, carrier, etc)
-	** W: letter corresponding to transporter subclass  more specific than transporter class (Eg: 1: Channel/pore  1.I: membrane-bounded channel) 
-	** X: # corresponding to transporter family (sometimes superfamily) (eg 1.I: membrane bounded  1.I.1 : Nuclear pore complex family)
-	** Y: # corresponding to subfamily of transporter 
-	** Z: # corresponding to substate or substrate range 
+	 * V: # corresponding to transporter class (eg channel, carrier, etc)
+	 * W: letter corresponding to transporter subclass  more specific than transporter class (Eg: 1: Channel/pore  1.I: membrane-bounded channel) 
+	 * X: # corresponding to transporter family (sometimes superfamily) (eg 1.I: membrane bounded  1.I.1 : Nuclear pore complex family)
+	 * Y: # corresponding to subfamily of transporter 
+	 * Z: # corresponding to substate or substrate range 
 - Tlen: length of target profile residues
 - Qlen: length of query sequence residues 
 - #: domains number (1…n dom)
