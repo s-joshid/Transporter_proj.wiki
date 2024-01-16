@@ -38,7 +38,8 @@ getting the dataset from collection; matching a query ID to HMMSearch; while 
 
 ## Q4: How does time of day affect which transporters are activated? 
 
-### Possible Approach: Could potentially cross check if we had metabolite and substrate data from the same regions at different times. Then would be the same approach as Q3 but now we would have time of day on X axis instead of location/depth 
+### Possible Approach: 
+Could potentially cross check if we had metabolite and substrate data from the same regions at different times. Then would be the same approach as Q3 but now we would have time of day on X axis instead of location/depth 
 
 ### Expected Results: 
 
@@ -49,15 +50,17 @@ might not be able to partition data on time of day if collection dataset does no
 
 ## Q5: what is the size distribution of the transporters? 
 
-### Possible approach: parse on the domain from and to fields and then create a resulting array where col 1 is domain size and col 2 is protein abundance. 
+### Possible approach: 
+parse on the domain from and to fields and then create a resulting array where col 1 is domain size and col 2 is protein abundance. 
 
 ### Expected Results 
 
 [[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/Picture5.png]]
 
-### Expected problems: domain size is not always also the size of the protein; in fact from a quick search, it mostly not. 
+### Expected problems:
+domain size is not always also the size of the protein; in fact from a quick search, it mostly not. 
 
-#Notes on formatting of results 
+# Notes on formatting of results 
  - HMMSearch has target name first and then query name 
  - HMMER doc recommends parsing based on space-delimited fields 
  - See pg 70/227 on HMMER user guide for more information
