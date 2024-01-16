@@ -5,9 +5,9 @@
 * I could find 55 HMMS by searching transporter HMMS -> good place to start 
 
 ### To expand further 
-* Instead of doing HMMscan, we can instead use InterPro scan  unfortunately this would be all proteins not just transporters; could do post filtering with the downloaded list of proteins from interpro
-      * https://www.biostars.org/p/308228/  they say you can access all the HMMS when downloaded but again, unless they’re named perfectly, I doubt I can pull out transporter HMMS 
-      *  Another option is to do directly to member databases and download the ones we want from there
+    * Instead of doing HMMscan, we can instead use InterPro scan  unfortunately this would be all proteins not just transporters; could do post filtering with the downloaded list of proteins from interpro
+    * https://www.biostars.org/p/308228/  they say you can access all the HMMS when downloaded but again, unless they’re named perfectly, I doubt I can pull out transporter HMMS 
+    *  Another option is to do directly to member databases and download the ones we want from there
 
 ## Classifying proteins
       * TSV for searched proteins includes Accession, Name, Source, DB, Type, Integrated, GO terms 
@@ -34,7 +34,7 @@
 
 ## Possible approaches 
 
- * 1st part would be to use uniport to ensure that we have a references database that has no repeats 
+  * 1st part would be to use uniport to ensure that we have a references database that has no repeats 
 
   * Use GO terms to classify what proteins do -> as it’s hierarchical, hopefully there is a level that can give us the type of transporter protein -> this level could be used to classify and create graphs 
 
