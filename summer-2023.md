@@ -5,8 +5,10 @@
 * I could find 55 HMMS by searching transporter HMMS -> good place to start 
 
 ### To expand further 
-    * Instead of doing HMMscan, we can instead use InterPro scan  unfortunately this would be all proteins not just transporters; could do post filtering with the downloaded list of proteins from interpro
-    * https://www.biostars.org/p/308228/  they say you can access all the HMMS when downloaded but again, unless they’re named perfectly, I doubt I can pull out transporter HMMS 
+    * Instead of doing HMMscan, we can instead use InterPro scan  unfortunately this would be all proteins not just transporters; 
+      could do post filtering with the downloaded list of proteins from interpro
+    * https://www.biostars.org/p/308228/  they say you can access all the HMMS when downloaded but again, unless they’re named perfectly,
+       I doubt I can pull out transporter HMMS 
     *  Another option is to do directly to member databases and download the ones we want from there
 
 ## Classifying proteins
