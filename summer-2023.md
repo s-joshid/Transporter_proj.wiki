@@ -51,7 +51,7 @@
 ## Interpro: 
 big database that combine member databases into one
 
-### Member DB sources (https://www.ebi.ac.uk/interpro/) :\
+### Member DB sources (https://www.ebi.ac.uk/interpro/) 👍 
 * CATH-Gene3D :  protein fams + domain architectures in complete genomes; based at University College, London, UK
 * CDD: collection of multiple annotated sequence alignment models for ancient domains and full-length proteins; includes NCBI mod4els, and domain models from several external source databases
 * HAMAP: profiles manually created by expert curators; based at Swiss institute of bioinformatics (SIB)
@@ -65,7 +65,7 @@ big database that combine member databases into one
 * SMART: allows identification & annotation of genetically mobile domains and analysis of domain architecture; at EMBL Germany 
 * SUPERFAMILY: library of profile hidem HMMS representing proteins of known structure, library based on SCOP classification; based on university of Bristol 
 
-### Possible Issues:
+### Possible Issues
 * Each db seems to have a diff protein classification nomenclature 
 * Tcdoms standard not applicable here
 
