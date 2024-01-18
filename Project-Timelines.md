@@ -13,6 +13,9 @@
 | 9/11-9/15 | Overall goal: <br> verify results so far contextually make sense <br> tie up loose ends in code <br> Steps: <br> Might take couple weeks <br> Conduct lit review to verify trends and data of interest make sense in an Npac context <br> Make sure code is reproducible and clean up git plus scripts|
 
 My thoughts: Standardization of HMMS and figuring out how to classify them all might take a week or so longer than I have down; Currently I’m not familiar with the mapping process so would love to hear if this realistic or too rushed
-|  
+
+
+
+
 
 
