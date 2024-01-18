@@ -15,6 +15,19 @@
 My thoughts: Standardization of HMMS and figuring out how to classify them all might take a week or so longer than I have down; Currently I’m not familiar with the mapping process so would love to hear if this realistic or too rushed
 
 
+# Winter 2023 
+
+| Week | Goal |
+| -------- | ------- |
+| Week 3 | Start annotations: <br> Script translating DNA -> aa seqs <br> Input this file + run |
+| Week 4 | Start best annotations scripts <br> * input annotation script's output <br> While that runs learn about next step's big picture (Tanomonical annotations) <br> * read MARFERRET and part C + read part about combining marferrey_ and other ref, want to look at marimicodb |
+| Week 5 | Fix any bugs if needed from last step <br> if not, get familiar with what scripts are needed for taxonomical annotations <br> * # of scripts needed + purpose of each script <br> * Inputs + outputs of each script|
+| Week 6 | Start on scripts to run tax. annotations, start debugging |
+| Week 7 | Debug + run Taxonomical annotations | 
+| Week 8 | Analyze results of Taxonomical annotations <br> * Verify they make sense contextually & potentially w/ a test set <br> Solidify pipeline so far| 
+| Week 9 | move on to creating some figures with the data present |
+| Week 10 | finish analysis on data so far, figure out good stopping pt |
+| finals week | Summarize work done this quarter, start planning spring quarter main goals |
 
 
 
