@@ -1,4 +1,4 @@
-# Summer 2023
+# Summer 2023 initial 
 
 | week   | goal |
 | -------- | ------- |
@@ -14,8 +14,18 @@
 
 My thoughts: Standardization of HMMS and figuring out how to classify them all might take a week or so longer than I have down; Currently I’m not familiar with the mapping process so would love to hear if this realistic or too rushed
 
+# Revised Summer 2023 
+| week   | goal |
+| -------- | ------- |
+| 7/31 - 8/4 | Overall goal: <br> To get NPac annotated w/ pfam + get InterproScan set up <br> Steps: <br> download all tc mapped pfams and filter through to get the ones we desire <br> Annotate NPac seqs w/ these pfams <br> Think through abt how to compare HMMer & Interproscan <br> Get Interproscan downloaded|
+| 8/7-8/11 | Overall goal: <br> Learn and Interpret InterproScan <br> Steps <br> Run Npac proteins with Interpro scan <br> Spend time getting familiar with results & filtering to draw out transporter proteins <br> compare these results to those when using HMMer |
+| 8/14 - 8/18 | Overall goal <br> Finish any remaining HMM vs Interpro Scan comparisons <br> Steps: <br> finish up any lingering steps from annotations, understand mapping process  |
+| 8/21 - 8/25 | Overall goal: <br> mapping short reads <Steps> Start developing mapping script, explore results of mapping & maybe spend time evaluating what graphs to create & focus on, start plotting if time |
+| 8/28 - 9/1 | Overall goal <br> Finish mapping short reads is needed, explore results <br> Steps <br> finish up / run mapping script, start exploring output format and potentially plotting abundance graphs (try & utilize previous plotting scripts); think through any new plots you want to generate |
+| 9/4-9/8 | Overall goal <br> explore another dataset <br> Steps: <Spend time getting to know other dataset & see how to join w/ short reads as well as what plots can be generated; start on said plots|
+| 9/11 - 9/15 | Overall goal <br> Keep generating plots, develop a roadmap for next quarter, tie up loose ends <br> Steps: <br> Verify that results so far so far make contextual sense- lit review, fix up loose ends in code, clean up git, plan for upcoming quarter |
 
-# Winter 2023 
+# Winter 2024 
 
 | Week | Goal |
 | -------- | ------- |
