@@ -77,5 +77,6 @@ want to start with going down the pipeline eg mapping and then if time at the en
 ### 
  Once the determination between Interpro & TCdoms has been made, I would like to do some data exploration on the results and create the abundance and potentially substrate graphs (at this point seems most likely with TCDoms rather than GO terms) if there is available data; then I would like to look into joining other datasets to dive deeper into data exploration (data such as depths proteins were found on, gyres, we had also talked about metabolite data which if substrate data exists would be interesting to join and see trends )
 ## Other directions: 
-### Could expand deeper on the best method to annotate proteins with DeepFry and conduct the experiment w/ neg/pos controls w/ uniport 
+### 
+Could expand deeper on the best method to annotate proteins with DeepFry and conduct the experiment w/ neg/pos controls w/ uniport 
 
