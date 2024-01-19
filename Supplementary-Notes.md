@@ -92,8 +92,8 @@ big database that combine member databases into one
 + Compare # proteins annotated by GO terms and ballpark # w useful go terms 
 + Compare these to # annotated w TCDoms 
 ### TCdoms vs Pfams? 
-+ Did do start on this but ended up switching to Interpro analysis. 
-+ The mapping got us back to family and subclass but any more specific
++ Did start on this but ended up switching to Interpro analysis. 
++ The mapping got us back to family and subclass but any more specific is a bit complicated 
 + Left off graphing these abundances w/ poetry 
 
 
