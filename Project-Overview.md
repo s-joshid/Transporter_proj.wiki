@@ -62,7 +62,8 @@ domain size is not always also the size of the protein; in fact from a quick sea
 
 # Personal project goals 
 ## Places of emphasis
-### want to showcase technical python skills and ability to project plan 
+### 
+want to showcase technical python skills and ability to project plan 
   + Technical python skills would be showcases through graph creation and parts of the pipeline 
     + Eg abundance graphs, substrate graphs... potential for 3D graphs as well 
     + Parts of pipeline are already in python as well as in shell scripts; data analysis is all py so far
@@ -70,9 +71,11 @@ domain size is not always also the size of the protein; in fact from a quick sea
     + I plan to keep making detailed notes to showcase though process and add these to the git
     + Want to start incorporating the wiki this quarter on; would help me improve documentation and technical communication 
 ## Areas of pipeline to learn
-### want to start with going down the pipeline eg mapping and then if time at the end maybe dive a bit into the start with RNA to short reads mapping seqs just to see how that works. For now, not a huge priority for me but it would be interesting to dive a bit into the whole pipeline
+### 
+want to start with going down the pipeline eg mapping and then if time at the end maybe dive a bit into the start with RNA to short reads mapping seqs just to see how that works. For now, not a huge priority for me but it would be interesting to dive a bit into the whole pipeline
 ## Project potential 
-###  Once the determination between Interpro & TCdoms has been made, I would like to do some data exploration on the results and create the abundance and potentially substrate graphs (at this point seems most likely with TCDoms rather than GO terms) if there is available data; then I would like to look into joining other datasets to dive deeper into data exploration (data such as depths proteins were found on, gyres, we had also talked about metabolite data which if substrate data exists would be interesting to join and see trends )
+### 
+ Once the determination between Interpro & TCdoms has been made, I would like to do some data exploration on the results and create the abundance and potentially substrate graphs (at this point seems most likely with TCDoms rather than GO terms) if there is available data; then I would like to look into joining other datasets to dive deeper into data exploration (data such as depths proteins were found on, gyres, we had also talked about metabolite data which if substrate data exists would be interesting to join and see trends )
 ## Other directions: 
 ### Could expand deeper on the best method to annotate proteins with DeepFry and conduct the experiment w/ neg/pos controls w/ uniport 
 
