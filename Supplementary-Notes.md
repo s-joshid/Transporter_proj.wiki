@@ -86,11 +86,32 @@ big database that combine member databases into one
 * Each db seems to have a diff protein classification nomenclature 
 * Tcdoms standard not applicable here
 
-### Short-term plan for Interpro Vs TcDoms 
+# Which software is best for accurately drawing out transporter proteins?
+## How we define best 
+###
+They accurately return the greatest number of transporter proteins
+## how do we ensure accuracy 
+###
+Both have e-scores in their outputs but interpro does have a disclaimer that e-values are specific to each member db so cannot be compared directly (might be an issue in our annotation process) and other output it as a part of their results but there are using other measures to filter so in Interpro’s eyes a match in the output is a match
+##
+My plan 
+###
+standardize the e-vals in Interproscan outputs and then use these values to pick the best annotation for each protein. From here we can annotate as normal and see which one gives us the bigger reference db
+
+##
+How to ensure only Transporters
+
+###
+HMMer: We limit the HMMS models used to only transporters eg: pfams mapped to tcdoms, and tcDoms HMMS
+Interpro: We would have to filter the results obtained As of how that’s looking like it would be through GO terms (need to switch on with apropate flag) (eg transmembrane  transporter)
+
+
+## Short-term plan for Interpro Vs TcDoms 
 + Have go terms and abundances on a csv; could cut abundances off at 100 or more and research those GO terms to see what information and specificity we’re obtaining, compare this to the tcDoms where we know we have at least down to the subclass for most 
 + Compare # proteins annotated by GO terms and ballpark # w useful go terms 
 + Compare these to # annotated w TCDoms 
-### TCdoms vs Pfams? 
+##
+TCdoms vs Pfams? 
 + Did start on this but ended up switching to Interpro analysis. 
 + The mapping got us back to family and subclass but any more specific is a bit complicated 
 + Left off graphing these abundances w/ poetry 
