@@ -91,7 +91,7 @@ big database that combine member databases into one
 + Have go terms and abundances on a csv; could cut abundances off at 100 or more and research those GO terms to see what information and specificity we’re obtaining, compare this to the tcDoms where we know we have at least down to the subclass for most 
 + Compare # proteins annotated by GO terms and ballpark # w useful go terms 
 + Compare these to # annotated w TCDoms 
-###TCdoms vs Pfams? 
+### TCdoms vs Pfams? 
 + Did do start on this but ended up switching to Interpro analysis. 
 + The mapping got us back to family and subclass but any more specific
 + Left off graphing these abundances w/ poetry 
