@@ -14,7 +14,7 @@
 
 My thoughts: Standardization of HMMS and figuring out how to classify them all might take a week or so longer than I have down; Currently I’m not familiar with the mapping process so would love to hear if this realistic or too rushed
 
-# Revised Summer 2023 
+# Summer 2023 revised 
 | week   | goal |
 | -------- | ------- |
 | 7/31 - 8/4 | Overall goal: <br> To get NPac annotated w/ pfam + get InterproScan set up <br> Steps: <br> download all tc mapped pfams and filter through to get the ones we desire <br> Annotate NPac seqs w/ these pfams <br> Think through abt how to compare HMMer & Interproscan <br> Get Interproscan downloaded|
