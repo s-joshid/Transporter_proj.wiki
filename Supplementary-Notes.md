@@ -98,8 +98,7 @@ My plan
 ###
 standardize the e-vals in Interproscan outputs and then use these values to pick the best annotation for each protein. From here we can annotate as normal and see which one gives us the bigger reference db
 
-##
-How to ensure only Transporters
+## How to ensure only Transporters
 
 ###
 HMMer: We limit the HMMS models used to only transporters eg: pfams mapped to tcdoms, and tcDoms HMMS
