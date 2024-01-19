@@ -30,6 +30,7 @@
     *  Another option is to do directly to member databases and download the ones we want from there
 
 ## Classifying proteins
+###
       * TSV for searched proteins includes Accession, Name, Source, DB, Type, Integrated, GO terms 
       * Site also has InterPro mapping to GO terms, mapping to UniPro, and PBD
 
