@@ -68,7 +68,8 @@
 ## Interpro: 
 big database that combine member databases into one
 
-### Member DB sources (https://www.ebi.ac.uk/interpro/) 👍 
+### Member DB sources 
+(https://www.ebi.ac.uk/interpro/) 
 * CATH-Gene3D :  protein fams + domain architectures in complete genomes; based at University College, London, UK
 * CDD: collection of multiple annotated sequence alignment models for ancient domains and full-length proteins; includes NCBI mod4els, and domain models from several external source databases
 * HAMAP: profiles manually created by expert curators; based at Swiss institute of bioinformatics (SIB)
@@ -85,4 +86,14 @@ big database that combine member databases into one
 ### Possible Issues
 * Each db seems to have a diff protein classification nomenclature 
 * Tcdoms standard not applicable here
+
+### Short-term plan for Interpro Vs TcDoms 
++ Have go terms and abundances on a csv; could cut abundances off at 100 or more and research those GO terms to see what information and specificity we’re obtaining, compare this to the tcDoms where we know we have at least down to the subclass for most 
++ Compare # proteins annotated by GO terms and ballpark # w useful go terms 
++ Compare these to # annotated w TCDoms 
+###TCdoms vs Pfams? 
++ Did do start on this but ended up switching to Interpro analysis. 
++ The mapping got us back to family and subclass but any more specific
++ Left off graphing these abundances w/ poetry 
+
 
