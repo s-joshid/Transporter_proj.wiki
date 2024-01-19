@@ -25,8 +25,8 @@ My thoughts: Standardization of HMMS and figuring out how to classify them all m
 | Week 6 | Start on scripts to run tax. annotations, start debugging |
 | Week 7 | Debug + run Taxonomical annotations | 
 | Week 8 | Analyze results of Taxonomical annotations <br> * Verify they make sense contextually & potentially w/ a test set <br> Solidify pipeline so far| 
-| Week 9 | move on to creating some figures with the data present |
-| Week 10 | finish analysis on data so far, figure out good stopping pt |
+| Week 9 | plan out what plots I hope to see and what Q s I want to answer |
+| Week 10 | start some analysis on data so far, figure out good stopping pt |
 | finals week | Summarize work done this quarter, start planning spring quarter main goals |
 
 
