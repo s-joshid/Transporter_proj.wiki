@@ -31,8 +31,8 @@
 
 ## Classifying proteins
 ###
-      * TSV for searched proteins includes Accession, Name, Source, DB, Type, Integrated, GO terms 
-      * Site also has InterPro mapping to GO terms, mapping to UniPro, and PBD
+  * TSV for searched proteins includes Accession, Name, Source, DB, Type, Integrated, GO terms 
+  * Site also has InterPro mapping to GO terms, mapping to UniPro, and PBD
 
 ## Matching to TcDoms in some way
 
