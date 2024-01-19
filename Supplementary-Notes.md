@@ -65,7 +65,7 @@
     * * Could also load in the unipro IDs and then use GO subsets to filter the proteins if that's easier 
 
 # Additional Notes on Interpro
-## Interpro: 
+###
 big database that combine member databases into one
 
 ### Member DB sources 
