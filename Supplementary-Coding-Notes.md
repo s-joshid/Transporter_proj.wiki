@@ -1,7 +1,7 @@
 # Concatenating diff pfam HMM profiles for HMMsearch 
 ###
 1st : <br>
-  download all pfams <br>
+  * download all pfams <br>
 
 2nd : <br>
   * use hmmfetch command to retrieve hmm profiles, then build own profile database w hmmpress 
