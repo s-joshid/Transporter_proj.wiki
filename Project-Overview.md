@@ -110,9 +110,9 @@ Could expand deeper on the best method to annotate proteins with DeepFry and con
 ###
 good if we want to highlight a few specific transporters, color-coded ocean map for each transporter class would probably be too hard to read
 [[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph1.png]]
-Pros 
-* easy to visualize trends and concentrations of certain transporters
-* has locational data but not taxonomical unless you filter the data you're making the graph 
+Pros <br>
+* easy to visualize trends and concentrations of certain transporters <br>
+* has locational data but not taxonomical unless you filter the data you're making the graph <br>
 <br>
 Cons
 * might not have concrete #s but rather ranges so lose some information there
@@ -121,11 +121,13 @@ Cons
 good for breaking down by each transporter class by the species that comprise them 
 [[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph2.png]]
 Pros 
-* easy visualization
+<br>
+* easy visualization <br>
 * dont lose too much information
 <br> 
 Cons 
-* might be hard to read if many families make up big sections of a transporter class 
-## Graph 3
+<br>
+* might be hard to read if many families make up big sections of a transporter class <br>
+## Graph 3 <br>
 Heat map would preserve taxnomoxial and transporter data, much easier breakdown and visualization of the trends but you loose locational data 
 [[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph3.png]]
