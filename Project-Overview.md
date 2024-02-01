@@ -113,6 +113,7 @@ good if we want to highlight a few specific transporters, color-coded ocean map 
 Pros 
 * easy to visualize trends and concentrations of certain transporters
 * has locational data but not taxonomical unless you filter the data you're making the graph 
+<br>
 Cons
 * might not have concrete #s but rather ranges so lose some information there
 ## Graph 2
@@ -121,7 +122,8 @@ good for breaking down by each transporter class by the species that comprise th
 [[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph2.png]]
 Pros 
 * easy visualization
-* dont lose too much information 
+* dont lose too much information
+<br> 
 Cons 
 * might be hard to read if many families make up big sections of a transporter class 
 ## Graph 3
