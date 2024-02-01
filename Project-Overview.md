@@ -106,23 +106,24 @@ want to start with going down the pipeline eg mapping and then if time at the en
 Could expand deeper on the best method to annotate proteins with DeepFry and conduct the experiment w/ neg/pos controls w/ uniport 
 
 # Abundance graph think through 
-##
-Graph 1
+## Graph 1
 ###
 good if we want to highlight a few specific transporters, color-coded ocean map for each transporter class would probably be too hard to read
 [[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph1.png]]
 Pros 
 * easy to visualize trends and concentrations of certain transporters
-cons
+* has locational data but not taxonomical unless you filter the data you're making the graph 
+Cons
 * might not have concrete #s but rather ranges so lose some information there
-##
-Graph 2
+## Graph 2
 ###
 good for breaking down by each transporter class by the species that comprise them 
 [[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph2.png]]
 Pros 
 * easy visualization
 * dont lose too much information 
-
 Cons 
 * might be hard to read if many families make up big sections of a transporter class 
+## Graph 3
+Heat map would preserve taxnomoxial and transporter data, much easier breakdown and visualization of the trends but you loose locational data 
+[[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph3.png]]
