@@ -29,14 +29,14 @@ My thoughts: Standardization of HMMS and figuring out how to classify them all m
 
 | Week | Goal |
 | -------- | ------- |
-| Week 3 | Start annotations: <br> Script translating DNA -> aa seqs <br> Input this file + run |
-| Week 4 | Start best annotations scripts <br> * input annotation script's output <br> While that runs learn about next step's big picture (Tanomonical annotations) <br> * read MARFERRET and part C + read part about combining marferrey_ and other ref, want to look at marimicodb |
-| Week 5 | Fix any bugs if needed from last step <br> if not, get familiar with what scripts are needed for taxonomical annotations <br> * # of scripts needed + purpose of each script <br> * Inputs + outputs of each script|
-| Week 6 | Start on scripts to run tax. annotations, start debugging |
-| Week 7 | Debug + run Taxonomical annotations | 
+| Week 3 | Start annotations: <br> Script translating DNA -> aa seqs 
+| Week 4 | learn about next step's big picture (Tanomonical annotations) <br> * read MARFERRET and part C + read part about combining marferrey_ and other ref, want to look at marimicodb |
+| Week 5 | run translating DNA --> aa seq script <br> plan out the figures I want to create by end of quarter|
+| Week 6 | Fix any bugs if needed from last step <br> annotate translated aa sequences, and run best annotations <br> get familiar with what scripts are needed for taxonomical annotations <br> * # of scripts needed + purpose of each script <br> * Inputs + outputs of each script|
+| Week 7 | Debug + run Taxonomical annotations <br> read tara oceans paper| 
 | Week 8 | Analyze results of Taxonomical annotations <br> * Verify they make sense contextually & potentially w/ a test set <br> Solidify pipeline so far| 
-| Week 9 | plan out what plots I hope to see and what Q s I want to answer |
-| Week 10 | start some analysis on data so far, figure out good stopping pt |
+| Week 9 |if needed, in further detail plan out what plots I hope to see and what Q s I want to answer <br> start on said plots |
+| Week 10 | start some analysis on plot created, figure out good stopping pt |
 | finals week | Summarize work done this quarter, start planning spring quarter main goals |
 
 
