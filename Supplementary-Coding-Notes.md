@@ -20,3 +20,4 @@ Nhmmr also does not seem viable because we would then be using dfam not pfam
 best Approach
 ###
 utilizing translate script provided through MarFERRET
+this uses [transeq](https://emboss.sourceforge.net/apps/release/6.6/emboss/apps/transeq.html) from the emboss 
