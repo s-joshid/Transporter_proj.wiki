@@ -105,3 +105,10 @@ want to start with going down the pipeline eg mapping and then if time at the en
 ### 
 Could expand deeper on the best method to annotate proteins with DeepFry and conduct the experiment w/ neg/pos controls w/ uniport 
 
+# Abundance graph think through 
+##
+idea 1
+###
+color-coded ocean map for each transporter class, alternatively good if we want to highlight a few specific transporters  
+##
+[[]]
