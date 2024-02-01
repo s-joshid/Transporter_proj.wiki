@@ -107,11 +107,22 @@ Could expand deeper on the best method to annotate proteins with DeepFry and con
 
 # Abundance graph think through 
 ##
-idea 1
+Graph 1
 ###
-good if we want to highlight a few specific transporters, color-coded ocean map for each transporter class would probably be too hard to reacd
+good if we want to highlight a few specific transporters, color-coded ocean map for each transporter class would probably be too hard to read
 [[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph1.png]]
 Pros 
 * easy to visualize trends and concentrations of certain transporters
 cons
 * might not have concrete #s but rather ranges so lose some information there
+##
+Graph 2
+###
+good for breaking down by each transporter class by the species that comprise them 
+[[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph2.png]]
+Pros 
+* easy visualization
+* dont lose too much information 
+
+Cons 
+* might be hard to read if many families make up big sections of a transporter class 
