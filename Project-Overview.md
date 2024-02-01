@@ -109,6 +109,9 @@ Could expand deeper on the best method to annotate proteins with DeepFry and con
 ##
 idea 1
 ###
-color-coded ocean map for each transporter class, alternatively good if we want to highlight a few specific transporters  
-##
-[[]]
+good if we want to highlight a few specific transporters, color-coded ocean map for each transporter class would probably be too hard to reacd
+[[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph1.png]]
+Pros 
+* easy to visualize trends and concentrations of certain transporters
+cons
+* might not have concrete #s but rather ranges so lose some information there
