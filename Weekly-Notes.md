@@ -8,3 +8,12 @@ worked on planning out desired [plots](https://github.com/s-joshid/Transporter_p
 ## 
 Notes <br>
 ###
+
+# 2/8 meeting
+###
+need to revise timeline <br>
+a couple questions about abstract 
+
+## 
+Notes 
+###
