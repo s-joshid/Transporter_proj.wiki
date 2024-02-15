@@ -21,3 +21,7 @@ Notes
 ###
 Currently annotations are running, once they finish I will run best annotation script
 working through taxonomical annotations, eight now I am getting marferret downloaded
+
+###
+Notes 
+start adding more coding details in here, so that you have scratch work and can refer back to it
