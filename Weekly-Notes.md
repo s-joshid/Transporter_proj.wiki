@@ -16,4 +16,8 @@ a couple questions about abstract
 
 ## 
 Notes 
+
+# 2/15
 ###
+Currently annotations are running, once they finish I will run best annotation script
+working through taxonomical annotations, eight now I am getting marferret downloaded
