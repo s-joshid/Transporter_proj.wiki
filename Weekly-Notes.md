@@ -34,3 +34,11 @@ start adding more coding details in here, so that you have scratch work and can 
 - use checks and count how many pfams you pull out and if that matches the mapping file 
 - look into hmmfetch to pull out these pfams
 -copy things over in multiple commits 
+
+Undergrad research symposium notes 
+- get rid of general statements like "still much left to be discovered" replace with specifics to your use case 
+- one step close - replace with actual contribution like how can transcriptomics can inform us of this 
+- "These proteins" --> transporters 
+- oceanic transcript samples 
+- Why transporters and not other types of proteins 
+- be specific, allows us to quantify transporter abundances which allows us to infer  
