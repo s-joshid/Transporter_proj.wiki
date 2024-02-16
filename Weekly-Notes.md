@@ -33,3 +33,4 @@ start adding more coding details in here, so that you have scratch work and can 
 `singularity exec --no-home --bind .:/proj ./containers/hmmer.sif hmmstat ./data/pfam_tcdoms_hmms | wc -l`
 - use checks and count how many pfams you pull out and if that matches the mapping file 
 - look into hmmfetch to pull out these pfams
+-copy things over in multiple commits 
