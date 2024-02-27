@@ -42,3 +42,11 @@ Undergrad research symposium notes
 - oceanic transcript samples 
 - Why transporters and not other types of proteins 
 - be specific, allows us to quantify transporter abundances which allows us to infer  
+
+# 2/29 
+##
+Process
+###
+
+##
+Notes
