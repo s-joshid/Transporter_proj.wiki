@@ -61,7 +61,7 @@ lines counted in csv from ipynb script: 1354
 <br>
 a note, this means there are 1352 unique pfams bc 1st entry is a 0 and last entry in file is TesT
  <br>
-HMM fetch command used: `singularity exec --no-home --bind .:/npac_transporters ./containers/hmmer.sif hmmfetch -f ./data/pfams/Pfam-A.hmm ./data/unique_mapped_pfamIDS.csv > ./data/transporterPfams.hmm`
+HMM fetch command used: `singularity exec --no-home --bind .:/npac_transporters ./containers/hmmer.sif hmmfetch -f ./data/pfams/Pfam-A.hmm ./data/final_format_mapped_pfamIDS.txt > ./data/transporterPfams.hmm`
 HMM press command:
 HMMSearch command: 
 annotations started: 
