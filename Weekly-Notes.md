@@ -47,7 +47,7 @@ Undergrad research symposium notes
 ##
 Process
 ###
-.ipynb code to create text-file (here)[https://colab.research.google.com/drive/1T2r08dvw0dGsv_s5mA_AliPJrXMfifUs]
+.ipynb code to create text-file [here](https://colab.research.google.com/drive/1T2r08dvw0dGsv_s5mA_AliPJrXMfifUs)
 <br>
 HMM fetch command used: `singularity exec --no-home --bind .:/npac_transporters ./containers/hmmer.sif hmmfetch -f ./data/pfams/Pfam-A.hmm ./data/unique_mapped_pfamIDS.csv > ./data/transporterPfams.hmm`
 ##
