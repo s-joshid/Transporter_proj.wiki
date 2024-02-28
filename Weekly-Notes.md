@@ -50,3 +50,4 @@ Process
 
 ##
 Notes
+`singularity exec --no-home --bind .:/npac_transporters ./containers/hmmer.sif hmmfetch -f ./data/pfams/Pfam-A.hmm ./data/unique_mapped_pfamIDS.csv > ./data/transporterPfams.hmm`
