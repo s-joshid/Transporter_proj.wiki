@@ -53,6 +53,8 @@ code to format key file to include the 2 decimals in the accession ID in the hmm
 <br>
 `grep -wf ./unique_mapped_pfamIDS.csv ./pfams/Pfam-A.hmm | grep -w "^ACC" > formatted_unique_mapped_pfamIDS.txt`
 <br>
+`sed 's/ACC\s*//g' ./formatted_unique_mapped_pfamIDS.txt > final_format_mapped_pfamIDS.txt`
+<br>
 counting lines this file: 1342
 <br>
 lines counted in csv from ipynb script: 1354
