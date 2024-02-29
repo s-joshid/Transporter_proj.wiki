@@ -52,9 +52,9 @@ Annotating with HMM notes
 <br>
 code to format key file to include the 2 decimals in the accession ID in the hmm file (indicates version)
 <br> 
-- `grep -wf ./unique_mapped_pfamIDS.csv ./pfams/Pfam-A.hmm | grep -w "^ACC" > formatted_unique_mapped_pfamIDS.txt`
+`grep -wf ./unique_mapped_pfamIDS.csv ./pfams/Pfam-A.hmm | grep -w "^ACC" > formatted_unique_mapped_pfamIDS.txt`
 <br>
-- `sed 's/ACC\s*//g' ./formatted_unique_mapped_pfamIDS.txt > final_format_mapped_pfamIDS.txt`
+ `sed 's/ACC\s*//g' ./formatted_unique_mapped_pfamIDS.txt > final_format_mapped_pfamIDS.txt`
 - counting lines this file: 1342 <br>
 - lines counted in csv from ipynb script: 1354 <br>
 - a note, this means there are 1352 unique pfams bc 1st entry is a 0 and last entry in file is TesT
