@@ -27,7 +27,7 @@ Notes
 start adding more coding details in here, so that you have scratch work and can refer back to it
 
 - 2,200 hmm profiles have ran but there are 21,100 HMMs total so it makes more sense to pull the pfams that are transporters out and then rerun bc we're only 10% through so would take 3 weeks 
--command used to count progress:
+- command used to count progress:
 `tail -n +4 HMMSearch_taraOceans.domblout.tab | tr -s ' ' | cut -d ' ' -f 5 | sort -u | wc -l`
 - Command used to see how many profiles were in combined tc+pfam: 
 `singularity exec --no-home --bind .:/proj ./containers/hmmer.sif hmmstat ./data/pfam_tcdoms_hmms | wc -l`
