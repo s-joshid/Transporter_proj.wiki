@@ -71,3 +71,5 @@ Notes
 <br>
 - Pull out the file with the 1342 IDs and compare to the 1352 to see which 10 exactly are missing to make a judgement call 
 - once this is made we can press w/ tc HMMS and annotate again
+<br>
+Commands from meeting:
