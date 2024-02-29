@@ -47,24 +47,28 @@ Undergrad research symposium notes
 ##
 Process
 ###
-.ipynb code to create text-file [here](https://colab.research.google.com/drive/1T2r08dvw0dGsv_s5mA_AliPJrXMfifUs)
+Annotating with HMM notes
+- .ipynb code to create text-file [here](https://colab.research.google.com/drive/1T2r08dvw0dGsv_s5mA_AliPJrXMfifUs)
 <br>
-code to format key file to include the 2 decimals in the accession ID in the hmm file (indicates version)
+- code to format key file to include the 2 decimals in the accession ID in the hmm file (indicates version)
 <br>
-`grep -wf ./unique_mapped_pfamIDS.csv ./pfams/Pfam-A.hmm | grep -w "^ACC" > formatted_unique_mapped_pfamIDS.txt`
+- `grep -wf ./unique_mapped_pfamIDS.csv ./pfams/Pfam-A.hmm | grep -w "^ACC" > formatted_unique_mapped_pfamIDS.txt`
 <br>
-`sed 's/ACC\s*//g' ./formatted_unique_mapped_pfamIDS.txt > final_format_mapped_pfamIDS.txt`
+- `sed 's/ACC\s*//g' ./formatted_unique_mapped_pfamIDS.txt > final_format_mapped_pfamIDS.txt`
 <br>
-counting lines this file: 1342
+- counting lines this file: 1342
 <br>
-lines counted in csv from ipynb script: 1354
+- lines counted in csv from ipynb script: 1354
 <br>
-a note, this means there are 1352 unique pfams bc 1st entry is a 0 and last entry in file is TesT
+- a note, this means there are 1352 unique pfams bc 1st entry is a 0 and last entry in file is TesT
  <br>
-HMM fetch command used: `singularity exec --no-home --bind .:/npac_transporters ./containers/hmmer.sif hmmfetch -f ./data/pfams/Pfam-A.hmm ./data/final_format_mapped_pfamIDS.txt > ./data/transporterPfams.hmm` <br>
-HMM press command: `singularity exec --no-home --bind .:/npac-transporter ./containers/hmmer.sif hmmpress ./data/transporterPfams.hmm` <br>
-HMMSearch -> changed HMM variable in hmm_annotations.sh to transporterPfams.hmm and ran <br>
-annotations started: 2/27 11:30 PM
+- HMM fetch command used: `singularity exec --no-home --bind .:/npac_transporters ./containers/hmmer.sif hmmfetch -f ./data/pfams/Pfam-A.hmm ./data/final_format_mapped_pfamIDS.txt > ./data/transporterPfams.hmm` <br>
+- HMM press command: `singularity exec --no-home --bind .:/npac-transporter ./containers/hmmer.sif hmmpress ./data/transporterPfams.hmm` <br>
+- HMMSearch -> changed HMM variable in hmm_annotations.sh to transporterPfams.hmm and ran <br>
+- annotations started: 2/27 11:30 PM <br>
+- checking at 2/29 12:00 AM, they have finished <br>
+Running best annotations script 
+- have to install pi.sif `singularity build --fakeroot marferret-py.sif Singularity`
 ##
 Notes
 <br>
