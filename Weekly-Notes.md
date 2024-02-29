@@ -63,8 +63,9 @@ code to format key file to include the 2 decimals in the accession ID in the hmm
 - HMMSearch -> changed HMM variable in hmm_annotations.sh to transporterPfams.hmm and ran <br>
 - annotations started: 2/27 11:30 PM <br>
 - checking at 2/29 12:00 AM, they have finished <br>
-Running best annotations script 
+Running best annotations script <br>
 - have to install pi.sif `singularity build --fakeroot marferret-py.sif Singularity`
+- running into issues here
 ##
 Notes
 <br>
