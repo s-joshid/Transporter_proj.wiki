@@ -102,4 +102,5 @@ Combining HMMS <br>
 Hmmpress  <br>
 `singularity exec --no-home --bind .:/npac-transporter ./containers/hmmer.sif hmmpress ./data/transporterPfams_tcDoms`
 Running annotations <br> 
-changed HMM variable in hmm_annotations.sh to transporterPfams_tcDoms.hmm and ran
+changed HMM variable in hmm_annotations.sh to transporterPfams_tcDoms.hmm and ran 
+
