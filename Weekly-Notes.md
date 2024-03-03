@@ -74,9 +74,12 @@ Notes
 - once this is made we can press w/ tc HMMS and annotate again
 <br>
 Commands to see which 10 are not pulled out: <br>
-`cut -d . -f 1 ./final_format_mapped_pfamIDS.txt | sort >> found-hmms.txt` <br>
-`sort ./unique_mapped_pfamIDS.csv >> wanted-hmms.txt` <br>
-`comm -23 wanted-hmms.txt found-hmms.txt` <br>
+`cut -d . -f 1 ./final_format_mapped_pfamIDS.txt | sort >> found-hmms.txt`
+ <br>
+`sort ./unique_mapped_pfamIDS.csv >> wanted-hmms.txt`
+ <br>
+`comm -23 wanted-hmms.txt found-hmms.txt`
+ <br>
 Findings: <br>
 - Pfams removed: <br>
 PF04401
