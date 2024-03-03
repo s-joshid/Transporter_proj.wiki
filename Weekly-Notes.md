@@ -67,9 +67,32 @@ Running best annotations script <br>
 - have to install pi.sif `singularity build --fakeroot marferret-py.sif Singularity`
 - running into issues here
 ##
+No
 Notes
 <br>
 - Pull out the file with the 1342 IDs and compare to the 1352 to see which 10 exactly are missing to make a judgement call 
 - once this is made we can press w/ tc HMMS and annotate again
 <br>
-Commands from meeting:
+Commands to see which 10 are not pulled out: <br>
+`cut -d . -f 1 ./final_format_mapped_pfamIDS.txt | sort >> found-hmms.txt` <br>
+`sort ./unique_mapped_pfamIDS.csv >> wanted-hmms.txt` <br>
+`comm -23 wanted-hmms.txt found-hmms.txt` <br>
+Findings: <br>
+- Pfams removed: <br>
+PF04401
+PF04600
+PF08802
+PF09315
+PF09433
+PF10526
+PF10582
+PF12003
+PF12082
+PF12370
+- Conclusion: <br>
+These pfams are obsolete which is why they aren't in the Pfam.HMM file so we can proceed with annotations <br>
+For next week:
+- combine HMMS 
+- run annotations
+- run best annotations
+- use tax annot data from tara and start generating figures
