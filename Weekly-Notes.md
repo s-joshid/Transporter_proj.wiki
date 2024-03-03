@@ -69,27 +69,24 @@ Running best annotations script <br>
 ##
 Notes
 ###
-<br>
 - Pull out the file with the 1342 IDs and compare to the 1352 to see which 10 exactly are missing to make a judgement call 
 - once this is made we can press w/ tc HMMS and annotate again
-<br>
 Commands to see which 10 are not pulled out: 
 `cut -d . -f 1 ./final_format_mapped_pfamIDS.txt | sort >> found-hmms.txt`
 `sort ./unique_mapped_pfamIDS.csv >> wanted-hmms.txt`
 `comm -23 wanted-hmms.txt found-hmms.txt`
- <br>
 Findings: <br>
 - Pfams removed: <br>
-PF04401
-PF04600
-PF08802
-PF09315
-PF09433
-PF10526
-PF10582
-PF12003
-PF12082
-PF12370
+PF04401 <br>
+PF04600 <br>
+PF08802 <br>
+PF09315 <br>
+PF09433 <br>
+PF10526 <br>
+PF10582 <br>
+PF12003 <br>
+PF12082 <br>
+PF12370 <br>
 - Conclusion: <br>
 These pfams are obsolete which is why they aren't in the Pfam.HMM file so we can proceed with annotations <br>
 For next week:
