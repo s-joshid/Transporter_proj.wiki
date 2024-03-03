@@ -64,7 +64,7 @@ code to format key file to include the 2 decimals in the accession ID in the hmm
 - annotations started: 2/27 11:30 PM <br>
 - checking at 2/29 12:00 AM, they have finished <br>
 Running best annotations script <br>
-- have to install pi.sif `singularity build --fakeroot marferret-py.sif Singularity`
+- have to install py.sif `singularity build --fakeroot py.sif Singularity`
 - running into issues here
 ##
 Notes
@@ -94,3 +94,12 @@ For next week: <br>
 - run annotations
 - run best annotations
 - use tax annot data from tara and start generating figures
+
+# 3/6 
+##
+Combining HMMS <br>
+`cat ./tcDoms/tcDomsGlobal/tcDoms.hmm transporterPfams.hmm > transporterPfams_tcDoms` 
+Hmmpress  <br>
+`singularity exec --no-home --bind .:/npac-transporter ./containers/hmmer.sif hmmpress ./data/transporterPfams_tcDoms`
+Running annotations <br> 
+changed HMM variable in hmm_annotations.sh to transporterPfams_tcDoms.hmm and ran
