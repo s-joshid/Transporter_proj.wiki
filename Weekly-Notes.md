@@ -87,8 +87,8 @@ PF10582 <br>
 PF12003 <br>
 PF12082 <br>
 PF12370 <br>
-- Conclusion: <br>
-These pfams are obsolete which is why they aren't in the Pfam.HMM file so we can proceed with annotations <br>
+Conclusion: <br>
+- These pfams are obsolete which is why they aren't in the Pfam.HMM file so we can proceed with annotations <br>
 For next week:
 - combine HMMS 
 - run annotations
