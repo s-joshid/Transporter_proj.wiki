@@ -73,11 +73,9 @@ Notes
 - Pull out the file with the 1342 IDs and compare to the 1352 to see which 10 exactly are missing to make a judgement call 
 - once this is made we can press w/ tc HMMS and annotate again
 <br>
-Commands to see which 10 are not pulled out: <br>
+Commands to see which 10 are not pulled out: 
 `cut -d . -f 1 ./final_format_mapped_pfamIDS.txt | sort >> found-hmms.txt`
- <br>
 `sort ./unique_mapped_pfamIDS.csv >> wanted-hmms.txt`
- <br>
 `comm -23 wanted-hmms.txt found-hmms.txt`
  <br>
 Findings: <br>
