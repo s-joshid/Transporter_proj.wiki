@@ -103,4 +103,6 @@ Hmmpress  <br>
 `singularity exec --no-home --bind .:/npac-transporter ./containers/hmmer.sif hmmpress ./data/transporterPfams_tcDoms`
 Running annotations <br> 
 changed HMM variable in hmm_annotations.sh to transporterPfams_tcDoms.hmm and ran 
-
+using the following command <br>
+`tail -n +4 HMMSearch_taraOceans.domblout.tab | tr -s ' ' | cut -d ' ' -f 5 | sort -u | wc -l` <br>
+we see that there are 1707 HMMS, out limit is 1342 + 364 = 1706
