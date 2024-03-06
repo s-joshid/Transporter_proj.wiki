@@ -108,3 +108,5 @@ using the following command <br>
 we see that there are 1707 lines, file contains # and .domblout as a line and out limit is 1342 + 364 = 1706 so we are under that <br>
 command to run best annotations: <br>
 `singularity exec --no-home --bind .:/Transporter_proj ./containers/py.sif ./analyses/4-function/best_annotation.py ./data/HMMSearch_taraOceans.domblout.tab ./data/custom_mapping.csv ./data/Best_Annotations_taraOceans.csv`
+annotations ran within the day <br>
+`wc -l Best_Annotations_taraOceans.csv` shows there are 6,508,696 genes
