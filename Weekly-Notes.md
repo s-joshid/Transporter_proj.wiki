@@ -110,3 +110,6 @@ command to run best annotations: <br>
 `singularity exec --no-home --bind .:/Transporter_proj ./containers/py.sif ./analyses/4-function/best_annotation.py ./data/HMMSearch_taraOceans.domblout.tab ./data/custom_mapping.csv ./data/Best_Annotations_taraOceans.csv`
 annotations ran within the day <br>
 `wc -l Best_Annotations_taraOceans.csv` shows there are 6,508,696 genes
+`` : 46775155 total non-redundant ref genes from Tara source file
+- percentage of proteins annotated using HMMS over summer:
+- how that compares to this rate: 
