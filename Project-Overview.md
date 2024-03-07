@@ -107,6 +107,7 @@ Could expand deeper on the best method to annotate proteins with DeepFry and con
 
 # Abundance graph think through 
 ## Graph 1
+<br>
 ###
 good if we want to highlight a few specific transporters, color-coded ocean map for each transporter class would probably be too hard to read
 [[https://github.com/s-joshid/Transporter_proj/blob/main/projNotes/spring2023/graph1.png]]
