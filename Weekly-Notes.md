@@ -111,6 +111,8 @@ command to run best annotations: <br>
 annotations ran within the day <br>
 `wc -l Best_Annotations_taraOceans.csv` shows there are 6,508,696 genes
 `` : 46775155 total non-redundant ref genes from Tara source file
+# 3/15
 - percentage of proteins annotated using HMMS over summer: 11.5% annotated 
 - how that compares to this rate: 13.9% annotated
 - in paper on tara find how (if) transcriptomics data was normalized:
+The metagenomics and metatranscriptomics profiles were normalized relative to the cell numbers in the sample by dividing the gene abundances by the median abundance of 10 universal single-copy phylogenetic marker genes. These genes were chosen because they represent constitutively expressed housekeeping genes across many conditions. Due to this the normalized metagenomic abundances can be interpreted as the per-cell # of gene copies of a given functional group and the metatranscriptomics normalized abundances can be thought of as the relative per-cell transcripts of a given functional group. These were then converted to integer counts using a pseudo-count and corrected using variance-stabilizing transformation. The resulting values can be interpreted as # of genes/transcripts per cell. The gene expression profiles representing the relative number of transcripts per gene copy correspond to the ratio between metagenomic and metatranscriptomics composition profiles. As these were log-transformed the expression profiles are computed as the difference between the log2-transformed metatranscriptomics profiles and the log2-transformed metagenomics ones.
