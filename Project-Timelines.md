@@ -56,3 +56,7 @@ My thoughts: Standardization of HMMS and figuring out how to classify them all m
 | Week 10 | make sure Git is user-friendly and easy to read for others |
 | finals week ||
 * Weeks 1-6/7 Would mainly be outputting analysis and visualization on data
+* sketch out poster, all the inputs and outputs of each figure
+* add a deadline for each figure for each schedule 
+* build a schedule around this and slack
+* slack lab hours
