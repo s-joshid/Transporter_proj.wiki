@@ -40,5 +40,19 @@ My thoughts: Standardization of HMMS and figuring out how to classify them all m
 | finals week | Summarize work done this quarter, start planning spring quarter main goals |
 
 
+# Spring 2024 
 
-
+| Week | Goal |
+| -------- | ------- |
+| Week 1 | Plan out scripts schedule, Start on the first visualization script|
+| Week 2 | debug first script|
+| Week 3 ||
+| Week 4 ||
+| Week 5 ||
+| Week 6 ||
+| Week 7 | wrap up script work and transition to synthesizing research so far and clean up visualization| 
+| Week 8 |Undergrad research symposium prep + event | 
+| Week 9 | clean up any loose ends, continue synthesizing research and cleaning up documentation|
+| Week 10 | make sure Git is user-friendly and easy to read for others |
+| finals week ||
+* Weeks 1-6/7 Would mainly be outputting analysis and visualization on data
