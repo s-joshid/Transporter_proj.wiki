@@ -21,3 +21,15 @@ best Approach
 ###
 utilizing translate script provided through MarFERRET
 this uses [transeq](https://emboss.sourceforge.net/apps/release/6.6/emboss/apps/transeq.html) from the emboss 
+
+
+## Assembling transporter expression main table
+
+### Inputs
+* Output from transporter annotation pipeline: `HMMSearch_taraOceans_tcDoms.domblout.tab`
+    * |Gene_ID|HMM_ID|class_|subclass|family|subfamily|substrate|gene_exp|
+
+### Output
+Table with the following headers:
+
+|Transporter_ID|TaxonID|SampleID|Abundance|
