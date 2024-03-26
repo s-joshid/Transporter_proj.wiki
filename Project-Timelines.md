@@ -44,13 +44,16 @@ My thoughts: Standardization of HMMS and figuring out how to classify them all m
 
 | Week | Goal |
 | -------- | ------- |
-| Week 1 | Plan out scripts schedule, Start on the first visualization script|
-| Week 2 | debug first script|
-| Week 3 ||
-| Week 4 ||
-| Week 5 ||
-| Week 6 ||
-| Week 7 | wrap up script work and transition to synthesizing research so far and clean up visualization| 
+| Week 1 | get all datasets downloaded and the small subsets pulled out (first 1500 lines) <br>
+script progress: have TC classification joined to the HMMSearch output, work through calculating gene expression |
+| Week 2 | finish gene expression calculation, explore how to incorporate taxonomic data, make a decision if a segmented bar graph is possible w/ taxonomic data, create the first overarching bargraph|
+| Week 3 |finish creating overarching bargraph if needed, identify (through lit research) samples of interest and work through pulling out geneIDs that relate back to said samples of interest |
+| Week 4 |make gene expression bar and pie charts for each sample of interest <br>
+intro section of Salazar paper (first 2 pages)|
+| Week 5 | write up descriptions of each figures and analysis about how they relate to understanding nutrient cycling <br>
+results and discussions section + conclusions of Salazar paper (10 pages)|
+| Week 6 |FLex week incase of bugs and unexpected roadblocks but continue to write up descriptions of each figures and analysis|
+| Week 7 | prep for undergrad research symposium- make sure writing is clean and poster is printed| 
 | Week 8 |Undergrad research symposium prep + event | 
 | Week 9 | clean up any loose ends, continue synthesizing research and cleaning up documentation|
 | Week 10 | make sure Git is user-friendly and easy to read for others |
