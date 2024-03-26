@@ -27,7 +27,7 @@ this uses [transeq](https://emboss.sourceforge.net/apps/release/6.6/emboss/apps/
 
 ### Inputs
 * Output from transporter annotation pipeline: `HMMSearch_taraOceans_tcDoms.domblout.tab`
-    * |Gene_ID|HMM_ID|class_|subclass|family|subfamily|substrate|gene_exp|
+    * Columns: Gene_ID, HMM_ID, class_, subclass, family, subfamily, substrate, gene_exp
 
 ### Output
 Table with the following headers:
